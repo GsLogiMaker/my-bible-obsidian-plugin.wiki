@@ -1,6 +1,4 @@
-# Chapters
-
-## Name format
+## Chapters: Name format
 
 ### {translation}
 The translation your Bible is being built for. Example: `YLT`
@@ -11,7 +9,7 @@ The numeric order for the current chapter.
 ### {order}
 The numeric order for the current book. For example, Genesis is the first book, so it's numeric order is `1`.
 
-## Body format
+## Chapters: Body format
 
 ### {translation}
 The translation your Bible is being built for. Example: `YLT`
@@ -48,10 +46,89 @@ The numeric order of the final chapter.
 ### {final_chapter_name}
 The name of the final chapter. This can be used to create links.
 
-# Verse
+## Verse: Format
 
-# Book
+### {verse}
+The numeric order of the current verse.
+### {verse_text}
+The text of the current verse. If `Build with dynamic verses` is active, this will be a codeblock that dynamicly renders as the verse from the currently selected translation. Otherwise, it will be the static text of the verse from translation your Bible is built with.
+### {translation}
+The translation your Bible is being built for. Example: `YLT`
+### {book}
+The name of the book this chapter is from. If `Abbreviate names` is active, then this will be the abbreviated book name.
+### {chapter}
+The numeric order for the current chapter.
+### {chapter_name}
+The name of the current chapter. This can be used to create links to this chapter.
+### {order}
+The numeric order for the current book. For example, Genesis is the first book, so it's numeric order is `1`.
+### {translation}
+The translation your Bible is being built for. Example: `YLT`
+### {book}
+The name of the book this chapter is from. If `Abbreviate names` is active, then this will be the abbreviated book name.
+### {chapter}
+The numeric order for the current chapter.
+### {order}
+The numeric order for the current book. For example, Genesis is the first book, so it's numeric order is `1`.
 
-# Index
+## Book: Name format
+### {translation}
+The translation your Bible is being built for. Example: `YLT`
+### {book}
+The name of the book this chapter is from. If `Abbreviate names` is active, then this will be the abbreviated book name.
+### {order}
+The numeric order for the current book. For example, Genesis is the first book, so it's numeric order is `1`.
 
-# Chapter indexes
+## Book index: Name format
+### {translation}
+The translation your Bible is being built for. Example: `YLT`
+
+## Book element format
+### {translation}
+The translation your Bible is being built for. Example: `YLT`
+### {book}
+The name of the book this chapter is from. If `Abbreviate names` is active, then this will be the abbreviated book name.
+### {order}
+The numeric order for the current book. For example, Genesis is the first book, so it's numeric order is `1`.
+
+## Book index: Body format
+### {translation}
+The translation your Bible is being built for. Example: `YLT`
+### {old_testament}
+The list of links to the books of the Old Testament.
+### {new_testament}
+The list of links to the books of the New Testament.
+### {apocrypha}
+The list of links to the books of the Apocrypha.
+
+## Chapter indexes: Name format
+### {translation}
+The translation your Bible is being built for. Example: `YLT`
+### {book}
+The name of the book this chapter is from. If `Abbreviate names` is active, then this will be the abbreviated book name.
+### {order}
+The numeric order for the current book. For example, Genesis is the first book, so it's numeric order is `1`.
+
+## Chapter indexes: Book element format
+### {translation}
+The translation your Bible is being built for. Example: `YLT`
+### {book}
+The name of the book this chapter is from. If `Abbreviate names` is active, then this will be the abbreviated book name.
+### {order}
+The numeric order for the current book. For example, Genesis is the first book, so it's numeric order is `1`.
+### {chapter}
+The numeric order for the current chapter.
+### {chapter_name}
+The name of the current chapter. This can be used to create links to this chapter.
+
+## Chapter indexes: Body format
+### {translation}
+The translation your Bible is being built for. Example: `YLT`
+### {book}
+The name of the book this chapter is from. If `Abbreviate names` is active, then this will be the abbreviated book name.
+### {order}
+The numeric order for the current book. For example, Genesis is the first book, so it's numeric order is `1`.
+### {chapter}
+The numeric order for the current chapter.
+### {chapter_name}
+The name of the current chapter. This can be used to create links to this chapter.
