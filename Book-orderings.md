@@ -27,7 +27,7 @@ There are different traditions that dictate the order that books are laid out in
 | Proverbs | Nahum |
 | Ecclesiastes | Habakkuk |
 | Song of Solomon | Zephaniah |
-| ***Major Prophets*** | Haggai |
+| ***Prophets*** | Haggai |
 | Isaiah | Zechariah |
 | Jeremiah | Malachi |
 | Lamentations | ***Ketuvim (Writings)*** |
