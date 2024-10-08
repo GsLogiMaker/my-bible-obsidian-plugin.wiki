@@ -46,4 +46,4 @@ There are different traditions that dictate the order that books are laid out in
 | Zechariah | 2 Chronicles |
 | Malachi |   |
 
-New Testament books are excluded from these lists because the different orderings don't affect it.
+New Testament books are excluded from these lists because the they are not affected.
