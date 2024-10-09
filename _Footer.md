@@ -1,0 +1,1 @@
+Share your faith and your note-taking techniques in the [MyBible Discord server](https://discord.gg/TkvdwWQ7uB)! Join like-minded Christian studiers in common faith in God, together on our journey to learn more about him!
