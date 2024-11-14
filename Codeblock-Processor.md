@@ -1,5 +1,7 @@
 **🚧 ...This page is a work in progress... 🚧**
 
+# mybible
+
 MyBible provides a custom templating language which resembles BBCode.
 
 ***
@@ -45,4 +47,20 @@ Usage:
 Processed result:
 ```
      Hello world!
+```
+
+# verse
+
+The `verse` codeblock is deprecated and will be removed in a future version of MyBible.
+
+Example:
+```
+    ```verse
+    Genesis 1:1
+    ```
+```
+
+Result:
+```
+    In the beginning [...]
 ```
