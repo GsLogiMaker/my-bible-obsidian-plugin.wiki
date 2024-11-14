@@ -25,5 +25,5 @@ Returns text from the Bible according to the reference.
 ### class `mb.Reference`
 A Bible reference.
 
-#### method `mb.Reference.text`
+#### method `text`
 Returns the text of the Bible reference. For example, `new mb.Reference("Genesis 1:1").text()` returns `In the beginning...`.
