@@ -1,3 +1,5 @@
+**🚧 ...This page is a work in progress... 🚧**
+
 This page documents the available tags when creating custom formatting in MyBible.
 
 ## Chapters: Name format
